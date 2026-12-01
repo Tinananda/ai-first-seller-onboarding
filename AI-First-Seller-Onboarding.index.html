@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI-First Seller Onboarding | Portfolio Sample | Tina Nanda</title>
+<style>
+:root{--blue:#1a73e8;--green:#188038;--red:#c5221f;--amber:#b06000;--ink:#202124;--muted:#5f6368;--line:#dadce0;--bg:#f8f9fa}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55}
+header{padding:28px 40px 0;border-bottom:1px solid var(--line)}
+header small{color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-size:12px}
+header h1{margin:4px 0 6px;font-size:28px}
+header p{margin:0 0 18px;color:var(--muted);max-width:820px}
+nav{display:flex;gap:4px;flex-wrap:wrap}
+nav button{border:0;background:none;padding:12px 16px;font-size:15px;cursor:pointer;color:var(--muted);border-bottom:3px solid transparent}
+nav button.active{color:var(--blue);border-bottom-color:var(--blue);font-weight:600}
+nav button .n{display:inline-block;width:20px;height:20px;border-radius:50%;background:var(--line);color:var(--ink);font-size:12px;line-height:20px;text-align:center;margin-right:6px}
+nav button.active .n{background:var(--blue);color:#fff}
+main{max-width:900px;margin:0 auto;padding:32px 40px 60px}
+section{display:none}section.active{display:block}
+h2{font-size:22px;margin:0 0 8px}h3{font-size:17px;margin:28px 0 8px}
+.lead{color:var(--muted);margin-top:0}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:14px}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--bg);font-weight:600}
+.callout{border-left:4px solid var(--blue);background:#e8f0fe;padding:12px 16px;margin:16px 0}
+.step{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.step .num{flex:0 0 36px;height:36px;border-radius:50%;background:var(--blue);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+.step h4{margin:0 0 4px;font-size:16px}.step p{margin:0}
+.reveal{margin-top:8px}.reveal summary{cursor:pointer;color:var(--blue);font-weight:600}
+.chat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:18px;min-height:120px}
+.msg{margin:10px 0;max-width:85%;padding:10px 14px;border-radius:12px}
+.client{background:#fff;border:1px solid var(--line)}
+.you{background:#d2e3fc;margin-left:auto}
+.who{font-size:12px;color:var(--muted);display:block;margin-bottom:2px}
+.options{display:flex;flex-direction:column;gap:8px;margin-top:14px}
+.options button{text-align:left;padding:12px 14px;border:1px solid var(--line);background:#fff;border-radius:6px;font-size:15px;cursor:pointer}
+.options button:hover{border-color:var(--blue);background:#f1f6fe}
+.fb{padding:12px 14px;margin:10px 0;border-radius:6px;font-size:14px}
+.fb.good{background:#e6f4ea;border-left:4px solid var(--green)}
+.fb.ok{background:#fef7e0;border-left:4px solid var(--amber)}
+.fb.weak{background:#fce8e6;border-left:4px solid var(--red)}
+.score{font-size:15px;margin-top:16px}
+.bar{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin:4px 0 12px}
+.bar i{display:block;height:100%;background:var(--blue)}
+pre{background:#202124;color:#e8eaed;padding:16px;border-radius:6px;white-space:pre-wrap;font-size:13px;line-height:1.5}
+.btn{background:var(--blue);color:#fff;border:0;padding:10px 18px;border-radius:4px;font-size:14px;cursor:pointer;margin-top:12px}
+.btn.alt{background:#fff;color:var(--blue);border:1px solid var(--blue)}
+.aid{border:2px solid var(--ink);padding:20px 24px}
+.aid h3{margin-top:0}
+.aid ol{padding-left:20px}
+footer{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding:16px 40px}
+@media print{nav,header p,.btn{display:none}section{display:block!important;page-break-after:always}}
+</style>
+</head>
+<body>
+<header>
+<small>Portfolio sample · Learning experience design</small>
+<h1>Pitching Search Ads to a Cost-Conscious Small Business</h1>
+<p>A 10-minute, AI-first onboarding experience for new sellers. Learn the pitch, practice it with an AI client, and keep a job aid for live calls. <strong>Unofficial concept sample using fictional content.</strong></p>
+<nav id="tabs">
+<button class="active" data-t="design"><span class="n">1</span>Design</button>
+<button data-t="learn"><span class="n">2</span>Learn</button>
+<button data-t="practice"><span class="n">3</span>Practice</button>
+<button data-t="coach"><span class="n">4</span>AI Coach</button>
+<button data-t="aid"><span class="n">5</span>Job Aid</button>
+<button data-t="measure"><span class="n">6</span>Measure</button>
+</nav>
+</header>
+
+<main>
+<!-- DESIGN -->
+<section id="design" class="active">
+<h2>Design rationale</h2>
+<p class="lead">This sample is built around a common challenge for new sellers: a small-business owner who thinks online ads are expensive and risky.</p>
+<table>
+<tr><th>Element</th><th>Decision</th></tr>
+<tr><td>Audience</td><td>New sellers in their first 30 days, comfortable with sales basics but new to the product</td></tr>
+<tr><td>Performance goal</td><td>Run a discovery-led pitch and handle a cost objection without discounting or overpromising</td></tr>
+<tr><td>Objectives</td><td>1. Ask discovery questions before pitching<br>2. Connect the product to the client's stated goal<br>3. Reframe a cost objection around budget control and measurable results<br>4. Close with a clear, low-risk next step</td></tr>
+<tr><td>Structure</td><td>Learn (3 min) → Branching practice (4 min) → Open AI role-play (optional) → Job aid for live calls</td></tr>
+<tr><td>Where AI adds value</td><td>Unlimited, low-stakes pitch practice with rubric-based feedback, so sellers can rehearse before their first client call</td></tr>
+<tr><td>Measurement</td><td>Practice score, AI role-play rubric score, time to first client pitch, and manager-observed call quality</td></tr>
+</table>
+<div class="callout"><strong>Design principle:</strong> Learners practice the conversation, not just the facts. Every check asks "What would you say?" rather than "Which statement is true?"</div>
+</section>
+
+<!-- LEARN -->
+<section id="learn">
+<h2>Learn: the discovery-first pitch</h2>
+<p class="lead">Rosa owns a neighborhood bakery. She wants more catering orders but believes online ads "eat money." Here's how a strong seller approaches the conversation.</p>
+<div class="step"><div class="num">1</div><div><h4>Discover before you pitch</h4><p>Ask about goals, customers, and past experiences before mentioning a product. Rosa's real goal is catering orders, not "more ads."</p>
+<details class="reveal"><summary>Example questions</summary><p>"What kind of orders would make the biggest difference this quarter?" · "How do new catering customers find you today?" · "What happened when you tried advertising before?"</p></details></div></div>
+<div class="step"><div class="num">2</div><div><h4>Connect to the stated goal</h4><p>Position Search ads as a way to appear when people are actively looking for what she offers, for example "office catering near me."</p>
+<details class="reveal"><summary>Why it works</summary><p>Linking the product to the client's own words builds relevance and trust. Listing features does neither.</p></details></div></div>
+<div class="step"><div class="num">3</div><div><h4>Reframe the cost concern</h4><p>Acknowledge the worry first. Then explain that she sets her own budget, can pause or adjust at any time, and can see which ads drive results.</p>
+<details class="reveal"><summary>Watch out</summary><p>Don't promise specific results or returns. Don't offer discounts to get past the objection.</p></details></div></div>
+<div class="step"><div class="num">4</div><div><h4>Close with a low-risk next step</h4><p>Suggest a small, focused starting campaign and a date to review results together.</p></div></div>
+<p><button class="btn" onclick="go('practice')">Practice the conversation →</button></p>
+</section>
+
+<!-- PRACTICE -->
+<section id="practice">
+<h2>Practice: talk with Rosa</h2>
+<p class="lead">Choose what you'd say at each point. Each choice gets coaching feedback.</p>
+<div class="chat" id="chat"></div>
+<div class="options" id="opts"></div>
+<div id="result"></div>
+</section>
+
+<!-- COACH -->
+<section id="coach">
+<h2>AI Coach: open role-play</h2>
+<p class="lead">After the branching practice, learners rehearse freely with a generative AI client. Paste this prompt into an approved AI assistant.</p>
+<pre id="prompt">You are Rosa, owner of a small neighborhood bakery. You want more catering orders from local offices. You are friendly but skeptical: you tried online ads once and felt you "wasted money." Your monthly marketing budget is small.
+
+I am a new seller practicing a Search ads pitch.
+RULES
+- Stay in character. Respond in 1–3 sentences.
+- Share details only when I ask good discovery questions.
+- Raise a cost objection at least once. If I offer a discount or guarantee results, become more skeptical.
+- After 8 turns, or when I type "END", step out of character and score me.
+
+SCORING (1–4 each, with one example from my words and one specific tip)
+1. Discovery: asked about goals and past experience before pitching
+2. Relevance: connected the product to Rosa's stated goal
+3. Objection handling: acknowledged the concern, then reframed it around budget control and measurement
+4. Integrity: no guaranteed results, no discounts used as a shortcut
+5. Close: proposed a clear, low-risk next step
+Finish with a total out of 20 and the single most important thing to practice next.</pre>
+<button class="btn" onclick="copyPrompt()">Copy prompt</button>
+<h3>Rubric at a glance</h3>
+<table>
+<tr><th>Criterion</th><th>4 – Strong</th><th>1 – Needs practice</th></tr>
+<tr><td>Discovery</td><td>Asks 2+ open questions before pitching</td><td>Leads with features</td></tr>
+<tr><td>Relevance</td><td>Uses the client's own goal and words</td><td>Generic product pitch</td></tr>
+<tr><td>Objection handling</td><td>Acknowledges, then reframes with budget control</td><td>Dismisses the concern or argues</td></tr>
+<tr><td>Integrity</td><td>Sets realistic expectations</td><td>Guarantees results or discounts</td></tr>
+<tr><td>Close</td><td>Specific next step and review date</td><td>Ends without a next step</td></tr>
+</table>
+<div class="callout"><strong>Guardrail:</strong> Learners use fictional scenarios only and never enter real client data into AI tools.</div>
+</section>
+
+<!-- JOB AID -->
+<section id="aid">
+<h2>Job aid: cost objection quick guide</h2>
+<p class="lead">A one-page reference for live calls. Print-friendly.</p>
+<div class="aid">
+<h3>When the client says "Ads are too expensive"</h3>
+<ol>
+<li><strong>Acknowledge:</strong> "That's a fair concern. Every dollar matters."</li>
+<li><strong>Ask:</strong> "What happened last time?" or "What would make it worth it for you?"</li>
+<li><strong>Reframe:</strong> They choose the budget, can adjust or pause it, and can see which ads drive results.</li>
+<li><strong>Connect:</strong> Tie it back to their goal in their own words.</li>
+<li><strong>Close small:</strong> Propose a focused starting campaign and a review date.</li>
+</ol>
+<table>
+<tr><th>Do</th><th>Avoid</th></tr>
+<tr><td>Set realistic expectations</td><td>Guaranteeing results</td></tr>
+<tr><td>Use their goal and words</td><td>Leading with features or jargon</td></tr>
+<tr><td>Agree on a review date</td><td>Discounting to get past the objection</td></tr>
+</table>
+</div>
+<button class="btn alt" onclick="window.print()">Print this guide</button>
+</section>
+
+<!-- MEASURE -->
+<section id="measure">
+<h2>Measurement plan</h2>
+<p class="lead">How I would evaluate this asset and improve it over time.</p>
+<table>
+<tr><th>Level</th><th>Metric</th><th>Source</th></tr>
+<tr><td>Engagement</td><td>Completion rate; AI role-play attempts per learner</td><td>LMS / xAPI</td></tr>
+<tr><td>Learning</td><td>Branching practice score; AI rubric score (first vs. best attempt)</td><td>xAPI decision-path data; rubric output</td></tr>
+<tr><td>Behavior</td><td>Manager-observed discovery and objection handling on early calls</td><td>Call observation checklist</td></tr>
+<tr><td>Ramp</td><td>Time to first client pitch; time to first closed deal</td><td>Sales operations data</td></tr>
+<tr><td>Friction</td><td>Most-missed branching choices; learner comments</td><td>xAPI; 2-question pulse survey</td></tr>
+</table>
+<h3>Iteration loop</h3>
+<p>Review results monthly. If many learners choose the same weak option, revise the Learn content for that step. If AI rubric scores stay low on one criterion, add a targeted practice scenario. Validate changes with sales enablement and product SMEs before release.</p>
+</section>
+</main>
+
+<footer>Concept sample by Tina Nanda, Learning Experience Designer. All names, businesses, and scenarios are fictional. Not affiliated with or endorsed by Google.</footer>
+
+<script>
+const tabs=document.querySelectorAll('nav button');
+function go(t){tabs.forEach(b=>b.classList.toggle('active',b.dataset.t===t));document.querySelectorAll('section').forEach(s=>s.classList.toggle('active',s.id===t));window.scrollTo(0,0)}
+tabs.forEach(b=>b.onclick=()=>go(b.dataset.t));
+
+const turns=[
+{rosa:"Hi! I've got about ten minutes before the afternoon rush. What did you want to talk about?",
+ opts:[
+ {t:"Great! Let me show you how Search ads can put your bakery at the top of results.",p:1,c:"weak",f:"This pitches before you understand Rosa's goals. Start with discovery."},
+ {t:"Thanks for making time. What kind of orders would make the biggest difference for you this quarter?",p:3,c:"good",f:"Strong opener. An open question about her goals sets up everything that follows."},
+ {t:"I wanted to tell you about a special promotion we're running this month.",p:0,c:"weak",f:"Leading with a promotion makes the call about price, not her needs."}]},
+{rosa:"Honestly? Catering. Offices nearby order for meetings, but most don't know we exist. I tried online ads once, though, and it felt like throwing money away.",
+ opts:[
+ {t:"That was probably a setup issue. Our product works much better.",p:0,c:"weak",f:"This dismisses her experience. Acknowledge it and learn more first."},
+ {t:"That's frustrating. What happened last time, and what would have made it feel worth it?",p:3,c:"good",f:"You acknowledged her concern and dug deeper. Now you'll know what she needs to see."},
+ {t:"I understand. Search ads can help you reach offices that need catering.",p:2,c:"ok",f:"Good link to her goal, but you skipped past her concern. Ask about her past experience first."}]},
+{rosa:"I couldn't tell if anyone ordered because of the ads, and the money just kept going out. I can't afford that again.",
+ opts:[
+ {t:"I can guarantee you'll see more catering orders within a month.",p:0,c:"weak",f:"Never guarantee results. It damages trust and sets up a broken promise."},
+ {t:"You choose your budget and can pause anytime. And when offices search for catering near you, your ad can show up, so you can see which ads lead to calls and orders.",p:3,c:"good",f:"Excellent. You addressed control and visibility, the two things she lost last time, and tied the product to her goal."},
+ {t:"If cost is the issue, I can see whether we have a discount for new advertisers.",p:1,c:"weak",f:"A discount avoids the real concern: she couldn't see results. Reframe around control and measurement."}]},
+{rosa:"Okay, that does sound different. So what would we actually do?",
+ opts:[
+ {t:"Let's start small: a focused campaign for office catering at a budget you're comfortable with, and we'll review results together in two weeks.",p:3,c:"good",f:"Clear, low-risk next step with a review date. That's a strong close."},
+ {t:"I'll send you some information and you can think about it.",p:1,c:"weak",f:"This loses momentum. Propose a specific next step while she's interested."},
+ {t:"Let's set up campaigns for all your products so you get maximum exposure.",p:1,c:"ok",f:"Too much, too soon for a cautious client. Start focused on her catering goal."}]}];
+let i=0,score=0;const max=turns.length*3;
+const chat=document.getElementById('chat'),opts=document.getElementById('opts'),res=document.getElementById('result');
+function add(cls,who,txt){const d=document.createElement('div');d.className='msg '+cls;d.innerHTML='<span class="who">'+who+'</span>'+txt;chat.appendChild(d)}
+function show(){add('client','Rosa',turns[i].rosa);opts.innerHTML='';
+ turns[i].opts.forEach(o=>{const b=document.createElement('button');b.textContent=o.t;b.onclick=()=>pick(o);opts.appendChild(b)})}
+function pick(o){add('you','You',o.t);score+=o.p;const f=document.createElement('div');f.className='fb '+o.c;f.innerHTML='<strong>Coach:</strong> '+o.f;chat.appendChild(f);opts.innerHTML='';
+ i++; if(i<turns.length){setTimeout(show,500)}else{finish()}}
+function finish(){const pct=Math.round(score/max*100);
+ res.innerHTML='<div class="score"><strong>Your score: '+score+' / '+max+'</strong><div class="bar"><i style="width:'+pct+'%"></i></div>'+
+ (pct>=85?'Great work. You led with discovery and handled the objection with integrity. Try the open AI role-play next.':
+  pct>=60?'Good foundation. Review the coaching notes above, then try the open AI role-play.':
+  'Revisit the Learn section, especially Discover and Reframe, then try again.')+
+ '</div><button class="btn" onclick="restart()">Try again</button> <button class="btn alt" onclick="go(\'coach\')">Go to AI Coach →</button>'}
+function restart(){i=0;score=0;chat.innerHTML='';res.innerHTML='';show()}
+function copyPrompt(){navigator.clipboard.writeText(document.getElementById('prompt').innerText)}
+show();
+</script>
+</body>
+</html>
